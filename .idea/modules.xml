@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/lokalpro.iml" filepath="$PROJECT_DIR$/lokalpro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/lokalpro_android.iml" filepath="$PROJECT_DIR$/android/lokalpro_android.iml" />
+    </modules>
+  </component>
+</project>

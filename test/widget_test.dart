@@ -1,0 +1,12 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:lokalpro/main.dart';
+
+void main() {
+  testWidgets('App smoke test', (WidgetTester tester) async {
+    await tester.pumpWidget(const ProviderScope(child: LokálProApp()));
+    await tester.pumpAndSettle();
+    // App should render without crashing
+    expect(find.byType(ProviderScope), findsOneWidget);
+  });
+}
