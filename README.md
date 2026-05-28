@@ -203,3 +203,5 @@ cd ios && pod install --repo-update
 ## 📄 Licenc
 
 MIT — szabad felhasználás, módosítás, demo céljára.
+
+<!-- test push: 2026-05-28 -->
